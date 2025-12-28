@@ -194,7 +194,7 @@ If your n8n version supports stdio transport, you can use the stdio version:
    npm start
    ```
 
-## Testing
+## Testing 
 
 ### Option 1: Using the Test Client Script (Recommended)
 
