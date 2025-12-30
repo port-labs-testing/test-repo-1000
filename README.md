@@ -1,5 +1,6 @@
 # Filesystem MCP Server
 
+
 A Model Context Protocol (MCP) server that provides filesystem operations for n8n AI agents. This server enables your n8n bot to list files, read file contents, and search through files.
 
 ## Features
